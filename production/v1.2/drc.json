@@ -1,0 +1,520 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-13T20:03:20+0000",
+    "kicad_version": "8.0.9",
+    "schematic_parity": [],
+    "source": "ramses-waveshare-base-v1.2.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference 'C2'",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 6.8
+                    },
+                    "uuid": "d8583a89-4b31-4c40-a15d-f2ff53e821c3"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 16.41,
+                        "y": 7.3
+                    },
+                    "uuid": "52845e1d-8d4c-4e93-be94-843df39f1147"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0905 mm)",
+            "items": [
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 13.61,
+                        "y": 6.3
+                    },
+                    "uuid": "e3c69577-f0ed-4eb6-9f59-f599544e63df"
+                },
+                {
+                    "description": "Reference 'C2'",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 6.8
+                    },
+                    "uuid": "d8583a89-4b31-4c40-a15d-f2ff53e821c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle on F.Silkscreen",
+                    "pos": {
+                        "x": 32.5,
+                        "y": 16.75
+                    },
+                    "uuid": "b2ad2c8b-298f-4978-87ec-d654e2ba9663"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'H2'",
+                    "pos": {
+                        "x": 3.23,
+                        "y": 20.39
+                    },
+                    "uuid": "b45bce7c-89d9-405d-8396-93deafa7d606"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle on F.Silkscreen",
+                    "pos": {
+                        "x": 63.75,
+                        "y": 17.3
+                    },
+                    "uuid": "8de1d5b6-7ab8-4d32-9fa0-fb7911f9889b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference 'H1'",
+                    "pos": {
+                        "x": 3.23,
+                        "y": 2.61
+                    },
+                    "uuid": "6e12b685-4b34-4162-a7af-114a1eedbf2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle on F.Silkscreen",
+                    "pos": {
+                        "x": 28.5,
+                        "y": 16.75
+                    },
+                    "uuid": "6acb9713-106c-41df-98cd-49eb8abe2e07"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle on F.Silkscreen",
+                    "pos": {
+                        "x": 36.5,
+                        "y": 16.75
+                    },
+                    "uuid": "a3ce1c06-566f-4bff-a452-041f38b209e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle on F.Silkscreen",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 16.75
+                    },
+                    "uuid": "e250b6fd-ad2b-4f32-87b0-a6227bc8bf53"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle on F.Silkscreen",
+                    "pos": {
+                        "x": 19.4,
+                        "y": 7.6
+                    },
+                    "uuid": "a06d2f82-858c-472f-9da6-034199ed0213"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle on F.Silkscreen",
+                    "pos": {
+                        "x": 52.4,
+                        "y": 7.6
+                    },
+                    "uuid": "16f5fff4-31d0-4c6f-8cb5-ea9f543e20aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle on F.Silkscreen",
+                    "pos": {
+                        "x": 11.4,
+                        "y": 7.6
+                    },
+                    "uuid": "6cf9aa4b-48b2-4f7a-8252-6e070d3a141a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle on F.Silkscreen",
+                    "pos": {
+                        "x": 22.5,
+                        "y": 7.44
+                    },
+                    "uuid": "b9330599-c6f7-44d9-af1f-07942db83c1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle on F.Silkscreen",
+                    "pos": {
+                        "x": 66.25,
+                        "y": 17.3
+                    },
+                    "uuid": "0129592c-ec3d-4af0-92fd-8cd8f7102414"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu",
+                    "pos": {
+                        "x": 0.4,
+                        "y": 0.4
+                    },
+                    "uuid": "39a1921f-291e-4b3f-8e8a-138b6e6273de"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of H2",
+                    "pos": {
+                        "x": 23.78,
+                        "y": 20.39
+                    },
+                    "uuid": "55870a24-b3f8-4359-a565-59e1b349ee09"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu",
+                    "pos": {
+                        "x": 0.4,
+                        "y": 0.4
+                    },
+                    "uuid": "39a1921f-291e-4b3f-8e8a-138b6e6273de"
+                },
+                {
+                    "description": "PTH pad 13 [GND] of H2",
+                    "pos": {
+                        "x": 36.48,
+                        "y": 20.39
+                    },
+                    "uuid": "6875e4d1-2ce4-4aac-80c6-c087fb8d1481"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1000 mm; actual 0.0650 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 0.0
+                    },
+                    "uuid": "f7d78bd4-cd36-41d0-bf9b-6a4d8c9f7b8c"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 77.69,
+                        "y": 8.79
+                    },
+                    "uuid": "27c0d087-c432-4eff-b611-8a8b014eaf29"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1000 mm; actual 0.0650 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 0.0
+                    },
+                    "uuid": "f7d78bd4-cd36-41d0-bf9b-6a4d8c9f7b8c"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 79.22,
+                        "y": 8.79
+                    },
+                    "uuid": "465a3d85-64ee-4875-82bd-a068054ffa04"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge (board setup constraints silk clearance 0.1000 mm; actual 0.0650 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 0.0
+                    },
+                    "uuid": "f7d78bd4-cd36-41d0-bf9b-6a4d8c9f7b8c"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 79.22,
+                        "y": 15.29
+                    },
+                    "uuid": "0ac4ff04-a038-49b1-8efa-d4cfd36f5bd5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 23.0
+                    },
+                    "uuid": "fba2086e-6a2a-494c-b399-c4c94957a092"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of MH1",
+                    "pos": {
+                        "x": 2.3,
+                        "y": 2.61
+                    },
+                    "uuid": "7fae69a2-f833-43b3-97ef-7f9f0a488019"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 23.0
+                    },
+                    "uuid": "fba2086e-6a2a-494c-b399-c4c94957a092"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of MH2",
+                    "pos": {
+                        "x": 2.3,
+                        "y": 20.39
+                    },
+                    "uuid": "ae9c825f-8f2f-45b0-8d24-6c4f2dac60ba"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint MH4",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 20.39
+                    },
+                    "uuid": "0d512ef7-98a9-40f3-9350-62db5d678dde"
+                },
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 20.39
+                    },
+                    "uuid": "1d07329f-d0e0-4c5d-b044-8fb43ba98785"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 20.39
+                    },
+                    "uuid": "1d07329f-d0e0-4c5d-b044-8fb43ba98785"
+                },
+                {
+                    "description": "Footprint MH2",
+                    "pos": {
+                        "x": 2.3,
+                        "y": 20.39
+                    },
+                    "uuid": "915bb69e-9223-45a3-bde9-f4ff3fa01f55"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 2.61
+                    },
+                    "uuid": "4eb9f9d9-27d5-4aeb-9995-4ba81c5b92ed"
+                },
+                {
+                    "description": "Footprint MH1",
+                    "pos": {
+                        "x": 2.3,
+                        "y": 2.61
+                    },
+                    "uuid": "6a8b8a31-6e0b-4797-a4d6-973cbeb009ac"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 2.61
+                    },
+                    "uuid": "4eb9f9d9-27d5-4aeb-9995-4ba81c5b92ed"
+                },
+                {
+                    "description": "Footprint MH3",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 2.61
+                    },
+                    "uuid": "e704682f-8797-4c98-a90a-662b39207faa"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+3V3_RF] on F.Cu, length 0.7418 mm",
+                    "pos": {
+                        "x": 62.46,
+                        "y": 10.0611
+                    },
+                    "uuid": "78a0ae79-050a-4b7e-ab31-61c39b0ecae4"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+3V3_RF] on B.Cu, length 0.7418 mm",
+                    "pos": {
+                        "x": 62.46,
+                        "y": 10.0611
+                    },
+                    "uuid": "abaf254b-4767-41d2-8997-76ada1cf58f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+.venv/
+.tools/
+*.dsn
+*.ses
+*.bak
+*-backups/
+__pycache__/
+*.log

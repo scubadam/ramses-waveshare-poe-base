@@ -139,26 +139,33 @@ module top_lid() {
 
     difference() {
         union() {
-            // Top lid outer shell
-            translate([0, 0, split_z])
-                rounded_box(out_l, out_w, lid_h, r=2.2);
+            // 1. Hollow outer lid shell
+            difference() {
+                translate([0, 0, split_z])
+                    rounded_box(out_l, out_w, lid_h, r=2.2);
+                translate([wall, wall, split_z - 0.5])
+                    rounded_box(in_l, in_w, lid_h - wall + 0.5, r=1.0);
+            }
 
-            // Inner snap-fit alignment lip extending down into bottom tray
+            // 2. Solid inner snap-fit lip fused cleanly into the lid wall (overlaps wall by 0.6mm at split_z..split_z+2.0)
             translate([wall + lip_gap, wall + lip_gap, split_z - lip_h])
                 difference() {
-                    rounded_box(in_l - 2*lip_gap, in_w - 2*lip_gap, lip_h + 0.5, r=1.0);
+                    rounded_box(in_l - 2*lip_gap, in_w - 2*lip_gap, lip_h + 2.0, r=1.0);
                     translate([lip_t, lip_t, -0.5])
-                        rounded_box(in_l - 2*lip_gap - 2*lip_t, in_w - 2*lip_gap - 2*lip_t, lip_h + 2, r=0.6);
+                        rounded_box(in_l - 2*lip_gap - 2*lip_t, in_w - 2*lip_gap - 2*lip_t, lip_h + 3.0, r=0.6);
+                }
+            // Stepped collar bridging the 0.25mm lip_gap solidly into the outer lid wall
+            translate([wall - 0.4, wall - 0.4, split_z])
+                difference() {
+                    rounded_box(in_l + 0.8, in_w + 0.8, 2.0, r=1.2);
+                    translate([lip_gap + lip_t + 0.4, lip_gap + lip_t + 0.4, -0.5])
+                        rounded_box(in_l - 2*lip_gap - 2*lip_t, in_w - 2*lip_gap - 2*lip_t, 3.0, r=0.6);
                 }
 
-            // SMA top-closing bridge (closes the U-slot around the SMA barrel when lid snaps on!)
+            // 3. SMA top-closing bridge fused solidly into the right outer wall (+1.5mm vertical overlap!)
             translate([out_l - wall, sma_y - sma_d/2 + 0.15, sma_z + sma_d/2 - 0.2])
-                cube([wall, sma_d - 0.3, split_z - (sma_z + sma_d/2 - 0.2) + 0.5]);
+                cube([wall, sma_d - 0.3, split_z - (sma_z + sma_d/2 - 0.2) + 1.5]);
         }
-
-        // Hollow lid interior
-        translate([wall, wall, split_z - 0.5])
-            rounded_box(in_l, in_w, lid_h - wall + 0.5, r=1.0);
 
         // --- LEFT WALL: RJ45 upper clearance cutout ---
         rj45_w = 16.4;

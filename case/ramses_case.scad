@@ -107,20 +107,20 @@ module bottom_tray() {
                 cube([2.2, wall + 2, 5.5]);
         }
 
-        // --- M2 bottom screw pass-through + countersink ---
+        // --- M2 bottom screw pass-through + 1.0mm countersink (leaves 1.0mm solid floor > 0.8mm) ---
         for (p = m2_holes) {
             translate([p[0], p[1], -1]) cylinder(d=2.3, h=wall + standoff_h + 2);
-            translate([p[0], p[1], -0.1]) cylinder(d=4.4, h=1.4);
+            translate([p[0], p[1], -0.1]) cylinder(d=4.4, h=1.0);
         }
     }
 
-    // --- 4 x Integrated 4.2mm M2 Standoffs (clears SMA bottom overhang & header pins!) ---
+    // --- 4 x Integrated 4.2mm M2 Standoffs (4.8mm OD -> 1.25mm wall, clears SMA & header pins) ---
     for (p = m2_holes) {
         difference() {
             translate([p[0], p[1], wall])
-                cylinder(d=4.4, h=standoff_h);
+                cylinder(d=4.8, h=standoff_h);
             translate([p[0], p[1], wall - 0.5])
-                cylinder(d=2.2, h=standoff_h + 1);
+                cylinder(d=2.3, h=standoff_h + 1);
         }
     }
 
@@ -173,9 +173,9 @@ module top_lid() {
         translate([-1, (out_w - rj45_w)/2, split_z - lip_h - 1])
             cube([wall + lip_t + 3, rj45_w, rj45_top - (split_z - lip_h - 1)]);
 
-        // --- RIGHT WALL: Clear inner lip around SMA barrel ---
-        translate([out_l - wall - lip_t - 1, sma_y - sma_d/2 - 0.5, split_z - lip_h - 1])
-            cube([lip_t + 1.5, sma_d + 1.0, lip_h + 2]);
+        // --- RIGHT WALL: Cleanly remove inner lip across SMA width (no <0.8mm sliver!) ---
+        translate([out_l - wall - lip_gap - lip_t - 0.5, sma_y - sma_d/2 - 0.5, split_z - lip_h - 1])
+            cube([lip_t + lip_gap + 0.5, sma_d + 1.0, lip_h + 3.0]);
 
         // --- POE MODULE (B) TOP EXHAUST VENTS (chimney convection right over PoE transformer & caps!) ---
         for (x = [wall + 15 : 4.5 : wall + 58]) {

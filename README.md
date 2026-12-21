@@ -1,11 +1,34 @@
 # RAMSES-II PoE RF Radio Base for Waveshare ESP32-S3-ETH (`v1.2`)
 
-> [!WARNING]
-> **STRICTLY UNVERIFIED / UNTESTED HARDWARE:** Revision `v1.2` has been ordered from JLCPCB and is currently awaiting physical delivery, electrical bring-up, RF range testing, and 3D-printed case fit verification. **Do not order boards for production use until this banner is removed and physical testing is confirmed.**
+> [!NOTE]
+> **STATUS — PCB `v1.2` INITIAL BRING-UP VERIFIED (SOAK-TESTING IN PROGRESS) · 3D CASE UNTESTED:**
+> Physical JLCPCB-assembled `v1.2` boards arrived on **2026-12-21** and passed first-try PoE bring-up, stock `ramses_esp_eth` pin compatibility, frequency auto-tuning, and live Evohome RX/TX testing with zero hardware rework. Multi-day soak testing is still underway, and the JLC3DP 3D-printed case is still in transit (unverified fit).
 
 A compact, plug-and-play **868 MHz CC1101 Radio Base carrier PCB** (and matching vented 3D-printed snap-fit enclosure) designed specifically for the **Waveshare ESP32-S3-ETH** development board + optional **Waveshare PoE Module (B)**, wired 1:1 to the stock upstream **[`PWhite-Eng/ramses_esp_eth`](https://github.com/PWhite-Eng/ramses_esp_eth)** firmware for Honeywell Evohome / RAMSES-II over wired PoE Ethernet + MQTT.
 
 Designed, routed, DRC-verified, and exported **100% headlessly** using **KiCad 8 CLI (`kicad-cli` + `pcbnew`)**, **`easyeda2kicad`**, **Freerouting 2.1.0**, and **OpenSCAD**.
+
+---
+
+## Hardware Bring-Up & Initial Results (`v1.2` — 2026-12-21)
+
+The 5 JLCPCB-assembled `v1.2` boards arrived with V-scored SMT tooling rails (snapped cleanly off) and booted on the very first power-on over PoE using stock `ramses_esp_eth` `v1.4.1` with zero bodge wires or pin remapping:
+
+| Metric | Old M5Stack + Jumper PoC | `RAMSES-II BASE v1.2` (Stubby Antenna) |
+| :--- | :--- | :--- |
+| **Evohome Controller (`01:xxxx`) RSSI** | `-86 dBm` | **`-78` to `-79 dBm`** (`+7–8 dB`) |
+| **BDR91 Boiler Relay (`13:xxxx`) RSSI** | `-71 dBm` | **`-59 dBm`** (`+12 dB`) |
+| **TX Round-Trip ACK (`1F41` / `2349`)** | Retries / slower | **`12–18 ms`** (first-try ACK) |
+| **Tuned CC1101 Carrier (`!FT` → `!FS`)** | `868.2935 MHz` (`0x21655a`) | **`868.3078 MHz`** (`0x21657e`) |
+| **ESP32-S3 Chip Temp (PoE + heatsinks)** | — | **`35.9 °C`** steady |
+| **Packet Drops / Radio Recoveries** | — | **`0` / `0`** |
+
+> [!TIP]
+> **Remember to run `scripts/tune_radio.py` (`!FT` → `!FS`)** on first bring-up if moving an already-flashed Waveshare from another CC1101 module — each `E07-900MM10S` has its own 26 MHz crystal tolerance (`+14.3 kHz` shift on our first unit).
+
+| Assembled `v1.2` PCB (Top) | Assembled `v1.2` PCB (Bottom) | Stacked with Waveshare ESP32-S3-ETH + PoE Module (B) |
+| :---: | :---: | :---: |
+| ![PCB v1.2 Top](docs/images/pcb_v1.2_top.jpg) | ![PCB v1.2 Bottom](docs/images/pcb_v1.2_bottom.jpg) | ![Assembled Stack](docs/images/assembled_stack_side.jpg) |
 
 ---
 
@@ -64,7 +87,7 @@ Ready-to-upload files in [`production/v1.2/`](production/v1.2/):
 ## 3D-Printed Vented Snap-Fit Case (`case/`)
 
 > [!NOTE]
-> Parametric OpenSCAD design ([`case/ramses_case.scad`](case/ramses_case.scad)) — **untested** until physical boards arrive.
+> Parametric OpenSCAD design ([`case/ramses_case.scad`](case/ramses_case.scad)) — **still in transit from JLC3DP / fit untested**.
 
 ![Vented Snap-Fit Case Preview](case/case_preview.png)
 

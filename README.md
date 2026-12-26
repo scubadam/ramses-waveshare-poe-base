@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/logo.png" width="260" alt="RAMSES-II STICK — 868 MHz PoE RF Base">
+</p>
+
 # RAMSES-II PoE RF Radio Base for Waveshare ESP32-S3-ETH (`v1.2`)
 
 > [!NOTE]
@@ -14,14 +18,14 @@ Designed, routed, DRC-verified, and exported **100% headlessly** using **KiCad 8
 
 The 5 JLCPCB-assembled `v1.2` boards arrived with V-scored SMT tooling rails (snapped cleanly off) and booted on the very first power-on over PoE using stock `ramses_esp_eth` `v1.4.1` with zero bodge wires or pin remapping:
 
-| Metric | Old M5Stack + Jumper PoC | `RAMSES-II BASE v1.2` (Stubby Antenna) |
-| :--- | :--- | :--- |
-| **Evohome Controller (`01:xxxx`) RSSI** | `-86 dBm` | **`-78` to `-79 dBm`** (`+7–8 dB`) |
-| **BDR91 Boiler Relay (`13:xxxx`) RSSI** | `-71 dBm` | **`-59 dBm`** (`+12 dB`) |
-| **TX Round-Trip ACK (`1F41` / `2349`)** | Retries / slower | **`12–18 ms`** (first-try ACK) |
-| **Tuned CC1101 Carrier (`!FT` → `!FS`)** | `868.2935 MHz` (`0x21655a`) | **`868.3078 MHz`** (`0x21657e`) |
-| **ESP32-S3 Chip Temp (PoE + heatsinks)** | — | **`35.9 °C`** steady |
-| **Packet Drops / Radio Recoveries** | — | **`0` / `0`** |
+| Metric | Old M5Stack + Jumper PoC | `v1.2` + Stubby Antenna | **`v1.2` + 195 mm 868 MHz Whip** |
+| :--- | :--- | :--- | :--- |
+| **Evohome Controller (`01:xxxx`) RSSI** | `-86 dBm` | `-70.6 dBm` (`+15 dB`) | **`-63.4 dBm`** (**`+22.6 dB`**) |
+| **BDR91 Boiler Relay #1 (`13:xxxx`) RSSI** | `-71 dBm` | `-57.3 dBm` (`+14 dB`) | **`-54.0 dBm`** (**`+17.0 dB`**) |
+| **BDR91 Boiler Relay #2 (`13:xxxx`) RSSI** | `-71 dBm` | `-60.0 dBm` (`+11 dB`) | **`-49.0 dBm`** (**`+22.0 dB`**) |
+| **TX Round-Trip ACK (`1F41` / `2349`)** | Retries / slower | **`12–18 ms`** (first-try ACK) | **`12–18 ms`** |
+| **Tuned CC1101 Carrier (`!FT` → `!FS`)** | `868.2935 MHz` (`0x21655a`) | **`868.3078 MHz`** (`0x21657e`) | **`868.3078 MHz`** |
+| **3.5-Day PoE Soak (`85 h`, heatsinks)** | — | — | **`36.9 °C` · `0` drops · `0` recoveries · `0` resets** |
 
 > [!TIP]
 > **Remember to run `scripts/tune_radio.py` (`!FT` → `!FS`)** on first bring-up if moving an already-flashed Waveshare from another CC1101 module — each `E07-900MM10S` has its own 26 MHz crystal tolerance (`+14.3 kHz` shift on our first unit).
